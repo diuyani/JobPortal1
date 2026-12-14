@@ -3,9 +3,9 @@ import React from "react";
 const Search = () => {
   return (
     <>
-      <form className="max-w-md mx-auto my-12 pt-20 ">
-        <h2 className="font-bold text-3xl">Lorem ipsum dolor sit amet.</h2>
-      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt.</p>
+      <form className="my-12 mx-4 ">
+        <h2 className="font-bold text-3xl">Find your new job today</h2>
+      <p className="text-body mb-4">Thousands of jobs in the computer, engineering and technology sectors are waiting for you.</p>
 
         <label
           for="search"
@@ -13,7 +13,7 @@ const Search = () => {
         >
           Search
         </label>
-        <div className="relative">
+        <div className="relative grid grid-cols-5 gap-2">
           <div className="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
             <svg
               className="w-4 h-4 text-body"
@@ -24,6 +24,7 @@ const Search = () => {
               fill="none"
               viewBox="0 0 24 24"
             >
+              
               <path
                 stroke="currentColor"
                 strokeLinecap="round"
@@ -34,14 +35,21 @@ const Search = () => {
           </div>
           <input
             type="search"
-            id="search"
-            className="block w-full p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body"
-            placeholder="Search"
+            id="position-search"
+            className=" p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-sm focus:ring-brand focus:border-brand shadow-xs placeholder:text-body col-span-2"
+            placeholder="Search by Position"
+            required
+          />
+          <input
+            type="search"
+            id="location-search"
+            className=" p-3 ps-9 bg-neutral-secondary-medium border border-default-medium text-heading text-sm rounded-sm focus:ring-brand focus:border-brand shadow-xs placeholder:text-body col-span-2 "
+            placeholder="Search by Location"
             required
           />
           <button
             type="button"
-            className="absolute end-1.5 bottom-1.5 text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded text-xs px-3 py-1.5 focus:outline-none"
+            className=" text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-sm text-xs px-3 py-1.5 focus:outline-none"
           >
             Search
           </button>
